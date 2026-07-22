@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商视频自动化剪辑"
+  short_description: "拆解爆款视频结构、匹配自有素材并生成预览与可编辑剪映草稿"
+  default_prompt: "使用 $automate-commerce-video-editing，把参考视频和产品素材库生成可审核的电商混剪项目。"
